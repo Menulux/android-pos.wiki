@@ -1,7 +1,5 @@
 # Menulux POS Sistemi - Restoran adisyon programı
 
-## Restoran için en iyi adisyon programı, restoran POS sistemi
-
 Restoran, cafe ve zincir işletmeler için yeni nesil bulut pos sistemi [restoran adisyon programı](https://www.menulux.com/restoran-otomasyonu/pos-sistemi/restoran-adisyon-programi) ile işletmenizi bir adım öteye taşıyın! Yüksek kaliteli, şık ve kullanıcı dostu görsel tasarıma sahip Menulux [restoran pos sistemi](https://www.menulux.com/restoran-otomasyonu/pos-sistemi/restoran-adisyon-programi) işletmenizde ihtiyaç duyduğunuz masa sipariş, adisyon yönetimi, online ve paket sipariş, cari ve ödenmez hesap yönetimi, stok sistemi ve gelişmiş entegrasyon özellikleri ile tüm sorunlarınızı çözmek için tasarlandı.
 
 ![Menulux Restoran POS Sistemi - Adisyon Programı](https://www.menulux.com/assets/images/banner/menulux-restaurant-pos.webp)
