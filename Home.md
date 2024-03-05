@@ -4,16 +4,24 @@
 
 Restoran, cafe ve zincir işletmeler için yeni nesil bulut pos sistemi [restoran adisyon programı](https://www.menulux.com/restoran-otomasyonu/pos-sistemi/restoran-adisyon-programi) ile işletmenizi bir adım öteye taşıyın! 
 
-Yüksek kaliteli, şık ve kullanıcı dostu görsel tasarıma sahip Menulux [restoran pos sistemi](https://www.menulux.com/restoran-otomasyonu/pos-sistemi/restoran-adisyon-programi) işletmenizde ihtiyaç duyduğunuz masa [sipariş sistemi](https://www.menulux.com/cafe-otomasyonu/pos-sistemi/cafe-adisyon-sistemi), adisyon yönetimi, online ve paket sipariş, cari ve ödenmez hesap yönetimi, stok sistemi ve gelişmiş entegrasyon özellikleri ile tüm sorunlarınızı çözmek için tasarlandı.
+Yüksek kaliteli, şık ve kullanıcı dostu görsel tasarıma sahip Menulux [restoran pos sistemi](https://www.menulux.com/restoran-otomasyonu/pos-sistemi/restoran-adisyon-programi) işletmenizde ihtiyaç duyduğunuz masa sipariş, adisyon yönetimi, online ve paket sipariş, cari ve ödenmez hesap yönetimi, stok sistemi ve gelişmiş entegrasyon özellikleri ile tüm sorunlarınızı çözmek için tasarlandı.
 
 ![Menulux Restoran POS Sistemi - Adisyon Programı](https://www.menulux.com/assets/images/banner/menulux-restaurant-pos.webp)
- [Menulux Restoran POS Sistemi - Adisyon Programı](https://www.menulux.com/restoran-otomasyonu/pos-sistemi/restoran-adisyon-programi)
+[Menulux Restoran POS Sistemi - Adisyon Programı](https://www.menulux.com/restoran-otomasyonu/pos-sistemi/restoran-adisyon-programi)
+
+
+***
+
 
 Android tabanlı olarak geliştirilen Menulux [restoran POS Sistemi](https://www.menulux.com/restoran-otomasyonu/pos-sistemi/restoran-adisyon-programi) tablet cihazlar üzerinde çalışabilir, bulut sistem altyapısı sayesinde her an her yerden yönetilebilir. Yemeksepeti, Getir, Trendyol gibi online yemek sipariş platformları ve mobil app siparişlerinizi [restoran programı](https://www.menulux.com/restoran-otomasyonu/pos-sistemi/restoran-adisyon-programi) üzerinde aynı ekrandan takip edebilirsiniz. 
 
 Online ve paket siparişlerin detaylı bilgilerini restoran [cafe adisyon sistemi](https://www.menulux.com/cafe-otomasyonu/pos-sistemi/cafe-adisyon-sistemi) üzerinde görebilir ve olası hataları en aza indirebilirsiniz.
 
 Daha detaylı bilgi için Menulux web sitesini ziyaret edin:
+
+
+***
+
 
 **Menulux POS Sistemleri**
 
@@ -40,6 +48,7 @@ Restoran, cafe ve zincir işletmeler için yeni nesil bulut tabanlı restoran ot
 [Menulux POS Sistemi - POS Yazılım Fiyatları](https://www.menulux.com/restoran-otomasyonu/pos-sistemi/adisyon-programi-fiyatlari)
 
 **Menulux POS Sistemi - Market Çözümleri**
+
 Market, büfe, kantin, kasap, manav gibi hızlı satış yapan işletmeler için yeni nesil market otomasyonu, barkodlu satış sistemi.
 
 [Menulux Market POS Sistemi - Market Barkod Sistemi](https://www.menulux.com/market-otomasyonu/barkod-sistemi/market-satis-programi)
@@ -72,19 +81,21 @@ Market, büfe, kantin, kasap, manav gibi hızlı satış yapan işletmeler için
 
 Restoran, cafe, pastane ve oteller için yeni nesil temassız dijital menü sistemleri
 
-[Menulux Dijital QR Menü - Temassız Karekod Menü - Restoran Menü Programı](https://www.menulux.com/restoran-otomasyonu/dijital-menu/karekod-qr-menu)
+[Menulux Dijital QR Menü - Restoran Karekod Menü Programı](https://www.menulux.com/restoran-otomasyonu/dijital-menu/karekod-qr-menu)
 
-[Menulux Dijital Tablet Menü - iPad Menü Sistemi - Restoran Menü Programı](https://www.menulux.com/restoran-otomasyonu/dijital-menu/tablet-menu-programi)
+[Menulux Dijital Tablet Menü - Restoran iPad Menü Sistemi](https://www.menulux.com/restoran-otomasyonu/dijital-menu/tablet-menu-programi)
 
-[Menulux Mobil Sipariş Uygulaması - Restoran Mobil App - Restoran Sadakat Programı](https://www.menulux.com/restoran-yazilimi/online-siparis-sistemi/mobil-siparis-uygulamasi)
+[Menulux Mobil Sipariş Uygulaması - Restoran Mobil App](https://www.menulux.com/restoran-yazilimi/online-siparis-sistemi/mobil-siparis-uygulamasi)
 
-[Menulux Garson Sipariş Uygulaması - Garson El Terminali - Restoran Sipariş Sistemi](https://www.menulux.com/restoran-otomasyonu/garson-cozumleri/mobil-garson-el-terminali)
+[Menulux Garson Sipariş Uygulaması - Garson El Terminali](https://www.menulux.com/restoran-otomasyonu/garson-cozumleri/mobil-garson-el-terminali)
 
-[Menulux Kurye Takip Uygulaması - Restoran Kurye Uygulaması - Online Sipariş Sistemi](https://www.menulux.com/restoran-yazilimi/paket-siparis-sistemi/kurye-takip-uygulamasi)
+[Menulux Kurye Takip Uygulaması - Restoran Kurye Uygulaması](https://www.menulux.com/restoran-yazilimi/paket-siparis-sistemi/kurye-takip-uygulamasi)
 
 **Menulux İletişim**
 
 Merhaba, sizin için ne yapabiliriz?
+
+Menulux Restoran Pos Sistemleri ürün ve hizmetleri hakkında bilgi almak için genel merkezimizi, call center çağrı merkezi numaramızı arayarak, veya info@menulux.com mail adresimize yazarak bize ulaşın. Detaylı bilgi ve teklif almak için web sitemizi ziyaret edin.
 
 [Menulux İletişim](https://www.menulux.com/iletisim)
 
