@@ -18,7 +18,7 @@ Yeni nesil POS Sistemleri, restoran, cafe, market ve zincirler için yeni nesil 
 
 Restoran, cafe ve zincir işletmeler için yeni nesil bulut tabanlı restoran otomasyonu, adisyon programı & POS sistemi
 
-[Menulux Restoran POS Sistemi - Restoran Adisyon Programı](https://www.menulux.com/restoran-otomasyonu/pos-sistemi/restoran-adisyon-programi
+[Menulux Restoran POS Sistemi - Restoran Adisyon Programı](https://www.menulux.com/restoran-otomasyonu/pos-sistemi/restoran-adisyon-programi)
 [Menulux Cafe POS Sistemi - Cafe Adisyon Sistemi](https://www.menulux.com/cafe-otomasyonu/pos-sistemi/cafe-adisyon-sistemi)
 [Menulux Bulut POS Sistemi - Tablet POS Sistemi](https://www.menulux.com/restoran-otomasyonu/pos-sistemleri/bulut-pos-sistemi)
 [Menulux Self Servis Sistemi - Self Servis Programı](https://www.menulux.com/restoran-otomasyonu/self-servis/self-servis-programi)
