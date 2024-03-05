@@ -1,4 +1,4 @@
-Menulux POS Sistemi - Restoran Adisyon Programı
+# Menulux POS Sistemi - Restoran Adisyon Programı
 
 Restoran, cafe ve zincir işletmeler için yeni nesil [bulut pos sistemi](https://www.menulux.com/cafe-otomasyonu/pos-sistemi/cafe-adisyon-sistemi) ve [restoran otomasyonu](https://www.menulux.com/restoran-otomasyonu/pos-sistemi/restoran-adisyon-programi) ile işletmenizi bir adım öteye taşıyın! Yüksek kaliteli, şık ve kullanıcı dostu görsel tasarıma sahip Menulux [restoran pos sistemi](https://www.menulux.com/restoran-otomasyonu/pos-sistemi/restoran-adisyon-programi) işletmenizde ihtiyaç duyduğunuz masa [sipariş sistemi](https://www.menulux.com/cafe-otomasyonu/pos-sistemi/cafe-adisyon-sistemi), adisyon yönetimi, online ve paket sipariş, cari ve ödenmez hesap yönetimi, stok sistemi ve gelişmiş entegrasyon özellikleri ile kapsamlı bir [restoran adisyon programı](https://www.menulux.com/restoran-otomasyonu/pos-sistemi/restoran-adisyon-programi) olarak tüm sorunlarınızı çözmek için tasarlandı.
 
