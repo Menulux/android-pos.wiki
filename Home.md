@@ -1,6 +1,6 @@
 # Menulux POS Sistemi - Restoran Adisyon Programı
 
-Restoran, cafe ve zincir işletmeler için yeni nesil bulut pos sistemi [restoran adisyon programı](https://www.menulux.com/restoran-otomasyonu/pos-sistemi/restoran-adisyon-programi) ile işletmenizi bir adım öteye taşıyın! Yüksek kaliteli, şık ve kullanıcı dostu görsel tasarıma sahip Menulux [restoran pos sistemi](https://www.menulux.com/restoran-otomasyonu/pos-sistemi/restoran-adisyon-programi) işletmenizde ihtiyaç duyduğunuz masa sipariş, adisyon yönetimi, online ve paket sipariş, cari ve ödenmez hesap yönetimi, stok sistemi ve gelişmiş entegrasyon özellikleri ile tüm sorunlarınızı çözmek için tasarlandı.
+Restoran, cafe ve zincir işletmeler için yeni nesil bulut pos sistemi ile işletmenizi bir adım öteye taşıyın! Yüksek kaliteli, şık ve kullanıcı dostu görsel tasarıma sahip Menulux restoran pos sistemi işletmenizde ihtiyaç duyduğunuz masa sipariş, adisyon yönetimi, online ve paket sipariş, cari ve ödenmez hesap yönetimi, stok sistemi ve gelişmiş entegrasyon özellikleri ile tüm sorunlarınızı çözmek için tasarlandı.
 
 ![Menulux Restoran POS Sistemi - Adisyon Programı](https://www.menulux.com/assets/images/banner/menulux-restaurant-pos.webp)
 [Menulux Restoran POS Sistemi - Adisyon Programı](https://www.menulux.com/restoran-otomasyonu/pos-sistemi/restoran-adisyon-programi)
@@ -9,11 +9,11 @@ Restoran, cafe ve zincir işletmeler için yeni nesil bulut pos sistemi [restora
 ***
 
 
-Android tabanlı olarak geliştirilen Menulux [restoran POS Sistemi](https://www.menulux.com/restoran-otomasyonu/pos-sistemi/restoran-adisyon-programi) tablet cihazlar üzerinde çalışabilir, bulut sistem altyapısı sayesinde her an her yerden yönetilebilir. Yemeksepeti, Getir, Trendyol gibi online yemek sipariş platformları ve mobil app siparişlerinizi [restoran programı](https://www.menulux.com/restoran-otomasyonu/pos-sistemi/restoran-adisyon-programi) üzerinde aynı ekrandan takip edebilirsiniz. 
+Android tabanlı olarak geliştirilen Menulux restoran POS Sistemi tablet cihazlar üzerinde çalışabilir, bulut sistem altyapısı sayesinde her an her yerden yönetilebilir. Yemeksepeti, Getir, Trendyol gibi online yemek sipariş platformları ve mobil app siparişlerinizi [restoran programı](https://www.menulux.com/restoran-otomasyonu/pos-sistemi/restoran-adisyon-programi) üzerinde aynı ekrandan takip edebilirsiniz. 
 
 Online ve paket siparişlerin detaylı bilgilerini restoran [cafe adisyon sistemi](https://www.menulux.com/cafe-otomasyonu/pos-sistemi/cafe-adisyon-sistemi) üzerinde görebilir ve olası hataları en aza indirebilirsiniz.
 
-Daha detaylı bilgi için [Menulux web sitesini](https://www.menulux.com/) ziyaret edin:
+Daha detaylı bilgi için Menulux [adisyon sistemi](https://www.menulux.com/) sayfasını ziyaret edin:
 
 
 ***
@@ -23,7 +23,7 @@ Daha detaylı bilgi için [Menulux web sitesini](https://www.menulux.com/) ziyar
 
 Yeni nesil POS Sistemleri, restoran, cafe, market ve zincirler için yeni nesil POS sistemi otomasyonu
 
-[Menulux POS Sistemleri](https://www.menulux.com/)
+[Menulux POS Sistemleri | Restoran Adisyon Programı, Cafe Adisyon Sistemi](https://www.menulux.com/)
 
 
 ***
