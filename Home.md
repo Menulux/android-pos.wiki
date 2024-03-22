@@ -11,7 +11,7 @@ Restoran, cafe ve zincir işletmeler için yeni nesil bulut pos sistemi ile işl
 
 Android tabanlı olarak geliştirilen Menulux restoran POS Sistemi tablet cihazlar üzerinde çalışabilir, bulut sistem altyapısı sayesinde her an her yerden yönetilebilir. Yemeksepeti, Getir, Trendyol gibi online yemek sipariş platformları ve mobil app siparişlerinizi [restoran programı](https://www.menulux.com/restoran-otomasyonu/pos-sistemi/restoran-adisyon-programi) üzerinde aynı ekrandan takip edebilirsiniz. 
 
-Online ve paket siparişlerin detaylı bilgilerini restoran [cafe adisyon sistemi](https://www.menulux.com/cafe-otomasyonu/pos-sistemi/cafe-adisyon-programi) üzerinde görebilir ve olası hataları en aza indirebilirsiniz.
+Online ve paket siparişlerin detaylı bilgilerini restoran [cafe adisyon sistemi](https://www.menulux.com/cafe-otomasyonu/pos-sistemi/cafe-adisyon-sistemi) üzerinde görebilir ve olası hataları en aza indirebilirsiniz.
 
 Daha detaylı bilgi için Menulux [adisyon sistemi](https://www.menulux.com/) sayfasını ziyaret edin:
 
@@ -35,7 +35,7 @@ Restoran, cafe ve zincir işletmeler için yeni nesil bulut tabanlı restoran ot
 
 [Menulux Restoran POS Sistemi - Restoran Adisyon Programı](https://www.menulux.com/restoran-otomasyonu/pos-sistemi/restoran-adisyon-programi)
 
-[Menulux Cafe POS Sistemi - Cafe Adisyon Sistemi](https://www.menulux.com/cafe-otomasyonu/pos-sistemi/cafe-adisyon-programi)
+[Menulux Cafe POS Sistemi - Cafe Adisyon Sistemi](https://www.menulux.com/cafe-otomasyonu/pos-sistemi/cafe-adisyon-sistemi)
 
 [Menulux Bulut POS Sistemi - Tablet POS Sistemi](https://www.menulux.com/restoran-otomasyonu/pos-sistemleri/bulut-pos-sistemi)
 
@@ -45,7 +45,7 @@ Restoran, cafe ve zincir işletmeler için yeni nesil bulut tabanlı restoran ot
 
 [Menulux Paket Servis Sistemi - Paket Sipariş Programı](https://www.menulux.com/restoran-otomasyonu/paket-servis/paket-siparis-programi)
 
-[Menulux POS Sistemi - POS Yazılım Fiyatları](https://www.menulux.com/fiyatlandirma)
+[Menulux POS Sistemi - POS Yazılım Fiyatları](https://www.menulux.com/restoran-otomasyonu/pos-sistemi/adisyon-programi-fiyatlari)
 
 
 ***
